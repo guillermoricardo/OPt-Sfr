@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { SITE } from "@/data/site";
@@ -19,7 +20,14 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-azul-noche text-crema">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
-        <Link href="/" className="font-display text-lg tracking-widest">
+        <Link href="/" className="flex items-center gap-2 font-display text-lg tracking-widest">
+          <Image
+            src="/images/brand/casa-selva-mark.png"
+            alt=""
+            width={32}
+            height={32}
+            className="h-8 w-8 object-contain"
+          />
           Casa Selva
         </Link>
 
