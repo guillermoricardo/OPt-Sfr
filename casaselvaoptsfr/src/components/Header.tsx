@@ -20,15 +20,15 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-azul-noche text-crema">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-2 font-display text-lg tracking-widest">
+        <Link href="/" className="flex items-center">
           <Image
-            src="/images/brand/casa-selva-mark.png"
-            alt=""
-            width={32}
-            height={32}
-            className="h-8 w-8 object-contain"
+            src="/images/brand/casa-selva-logo.png"
+            alt="Casa Selva"
+            width={1571}
+            height={838}
+            priority
+            className="h-12 w-auto object-contain"
           />
-          Casa Selva
         </Link>
 
         <nav className="hidden gap-6 text-sm font-display tracking-wider lg:flex">
