@@ -35,11 +35,19 @@ export const FOTOS_NATURALEZA: Foto[] = [
   { src: "/images/property/natura-05-playa.jpg", alt: { es: "Playa Norte de Sayulita cerca de Casa Selva", en: "Sayulita's Playa Norte near Casa Selva" } },
 ];
 
+export const FOTOS_COMEDOR: Foto[] = [
+  { src: "/images/comedor/comedor-01-fruta.jpg", alt: { es: "Desayuno con fruta fresca, croissant y huevo sobre pan de aguacate", en: "Breakfast with fresh fruit, croissant and egg on avocado toast" } },
+  { src: "/images/comedor/comedor-02-terraza.jpg", alt: { es: "Huéspedes desayunando en la terraza rodeada de selva", en: "Guests having breakfast on the jungle-surrounded terrace" } },
+  { src: "/images/comedor/comedor-03-trabajando.jpg", alt: { es: "Huésped trabajando en la barra del comedor con vista a la selva", en: "Guest working at the dining bar overlooking the jungle" } },
+  { src: "/images/comedor/comedor-04-brindis.jpg", alt: { es: "Dos huéspedes brindando con café y jugo en la terraza", en: "Two guests toasting with coffee and juice on the terrace" } },
+];
+
 export const FOTOS_TODAS: Foto[] = [
   ...FOTOS_ALBERCA,
   ...FOTOS_JARDINES,
   ...FOTOS_INTERIORES,
   ...FOTOS_NATURALEZA,
+  ...FOTOS_COMEDOR,
 ];
 
 export const FOTOS_HERO: Foto[] = [
@@ -47,5 +55,6 @@ export const FOTOS_HERO: Foto[] = [
   FOTOS_JARDINES[3],
   FOTOS_INTERIORES[2],
   FOTOS_NATURALEZA[3],
+  FOTOS_COMEDOR[1],
   FOTOS_ALBERCA[4],
 ];

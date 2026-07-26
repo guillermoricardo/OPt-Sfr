@@ -7,12 +7,14 @@ import {
   FOTOS_JARDINES,
   FOTOS_INTERIORES,
   FOTOS_NATURALEZA,
+  FOTOS_COMEDOR,
 } from "@/data/photos";
 
 const CATEGORIAS = [
   { key: "alberca", titulo: { es: "Alberca", en: "Pool" }, fotos: FOTOS_ALBERCA },
   { key: "jardines", titulo: { es: "Selva y jardines", en: "Jungle & gardens" }, fotos: FOTOS_JARDINES },
   { key: "interiores", titulo: { es: "Interiores de cabaña", en: "Cabin interiors" }, fotos: FOTOS_INTERIORES },
+  { key: "comedor", titulo: { es: "Comedor", en: "Dining area" }, fotos: FOTOS_COMEDOR },
   { key: "naturaleza", titulo: { es: "Naturaleza y playa", en: "Nature & beach" }, fotos: FOTOS_NATURALEZA },
 ];
 
