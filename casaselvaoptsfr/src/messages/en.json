@@ -67,9 +67,5 @@
   },
   "footer": {
     "derechos": "All rights reserved."
-  },
-  "chat": {
-    "nombre": "Selva",
-    "placeholder": "Selva, the Relevance AI booking agent, will be connected here in Phase 2 of the project."
   }
 }

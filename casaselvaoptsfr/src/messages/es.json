@@ -67,9 +67,5 @@
   },
   "footer": {
     "derechos": "Todos los derechos reservados."
-  },
-  "chat": {
-    "nombre": "Selva",
-    "placeholder": "Aquí se conectará el agente de reservas Selva (Relevance AI) en la Fase 2 del proyecto."
   }
 }

@@ -29,7 +29,7 @@ Por instrucción explícita del propietario: **no se toca el sitio en vivo ni el
 - [ ] Crear el proyecto de Sanity y los schemas definidos en `docs/data-model.md`
 - [ ] Invitar al propietario al Sanity Studio (rol Editor) para que pueda editar contenido sin código
 - [ ] Migrar el contenido hardcodeado de la Fase 1 a Sanity
-- [ ] Conectar el widget real del agente "Selva" (script de Relevance AI)
+- [x] Conectar el widget real del agente "Selva" (script de Relevance AI)
 - [ ] Cargar las fotos finales del propietario
 - [ ] Revisión final del copy bilingüe
 
