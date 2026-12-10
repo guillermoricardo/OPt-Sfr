@@ -68,7 +68,7 @@ export default function ChatWidget() {
           aria-label={t("nombre")}
         >
           <div className="flex items-center gap-3 border-b border-arena px-4 py-3">
-            <Image src={AVATAR} alt="" width={44} height={44} className="h-11 w-11 rounded-full" />
+            <Image src={AVATAR} alt="" width={56} height={56} className="h-14 w-14 rounded-full" />
             <div>
               <p className="font-display text-sm tracking-wider text-terracota">{t("nombre")}</p>
               <p className="text-xs opacity-70">{t("subtitulo")}</p>
@@ -123,14 +123,14 @@ export default function ChatWidget() {
 
       <button
         onClick={() => setOpen((v) => !v)}
-        className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border-2 border-crema bg-terracota text-crema shadow-lg transition-transform hover:scale-105"
+        className="flex h-20 w-20 items-center justify-center overflow-hidden rounded-full border-2 border-crema bg-terracota text-crema shadow-lg transition-transform hover:scale-105"
         aria-label={t("nombre")}
         aria-expanded={open}
       >
         {open ? (
           <span className="font-display text-2xl leading-none">×</span>
         ) : (
-          <Image src={AVATAR} alt="" width={64} height={64} className="h-full w-full object-cover" priority />
+          <Image src={AVATAR} alt="" width={80} height={80} className="h-full w-full object-cover" priority />
         )}
       </button>
     </div>
