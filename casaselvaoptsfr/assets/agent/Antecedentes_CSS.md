@@ -174,9 +174,9 @@ El agente debe guiar al huésped por los siguientes pasos:
 4. **Número de huéspedes** — máximo 2 personas en todas las cabañas, excepto Treehouse (máximo 3).
 5. **Datos del huésped** — nombre completo, correo electrónico y número de WhatsApp/teléfono.
 6. **Resumen y confirmación** — mostrar el resumen completo y pedir confirmación.
-7. **Seguimiento** — indicar que el equipo de Casa Selva contactará al huésped vía email o WhatsApp para confirmar disponibilidad final y enviar el enlace de pago.
+7. **Confirmación** — con la aprobación del huésped, verificar disponibilidad en Google Calendar, crear el evento, registrar la reserva en Sheets y enviar el email de confirmación (ver instrucciones del agente).
 
-> **Importante:** El agente no debe confirmar una reserva como 100% garantizada sin que el equipo del hotel valide la disponibilidad real. Siempre indicar: "Recibirás confirmación por parte de nuestro equipo en las próximas horas."
+> **Importante:** Solo confirmar la reserva después de verificar la disponibilidad real en Google Calendar. Si no hay disponibilidad o una herramienta falla, no confirmar: ofrecer otras fechas o cabañas, o el contacto por WhatsApp +52 322 244 1794.
 
 ---
 

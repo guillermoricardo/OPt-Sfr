@@ -23,7 +23,7 @@
     "seccionAmenidadesTitulo": "Amenidades",
     "verAmenidades": "Ver todas las amenidades",
     "chatTitulo": "¿Tienes dudas o quieres cotizar?",
-    "chatTexto": "Selva, nuestro asistente de reservas, te ayuda a elegir cabaña, cotizar por temporada y dejar tu solicitud de reserva."
+    "chatTexto": "Chacha, nuestra agente de reservas, te ayuda a elegir cabaña, cotizar por temporada y reservar tus fechas."
   },
   "habitaciones": {
     "titulo": "Habitaciones",
@@ -69,7 +69,12 @@
     "derechos": "Todos los derechos reservados."
   },
   "chat": {
-    "nombre": "Selva",
-    "placeholder": "Aquí se conectará el agente de reservas Selva (Relevance AI) en la Fase 2 del proyecto."
+    "nombre": "Chacha",
+    "subtitulo": "Agente de reservas",
+    "bienvenida": "Hola, soy {nombre}, la agente de reservas de Casa Selva. Cuéntame qué fechas tienes en mente y cuántas personas viajan, y te ayudo a elegir cabaña y cotizar.",
+    "inputPlaceholder": "Escribe tu mensaje…",
+    "enviar": "Enviar",
+    "escribiendo": "Escribiendo…",
+    "error": "No pude responder en este momento. Escríbenos por WhatsApp al +52 322 244 1794."
   }
 }

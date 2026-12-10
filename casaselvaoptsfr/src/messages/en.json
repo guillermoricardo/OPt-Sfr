@@ -23,7 +23,7 @@
     "seccionAmenidadesTitulo": "Amenities",
     "verAmenidades": "See all amenities",
     "chatTitulo": "Questions or want a quote?",
-    "chatTexto": "Selva, our booking assistant, helps you pick a cabin, get a seasonal quote, and leave your reservation request."
+    "chatTexto": "Chacha, our booking agent, helps you pick a cabin, get a seasonal quote, and book your dates."
   },
   "habitaciones": {
     "titulo": "Cabins",
@@ -69,7 +69,12 @@
     "derechos": "All rights reserved."
   },
   "chat": {
-    "nombre": "Selva",
-    "placeholder": "Selva, the Relevance AI booking agent, will be connected here in Phase 2 of the project."
+    "nombre": "Chacha",
+    "subtitulo": "Booking assistant",
+    "bienvenida": "Hi, I'm {nombre}, Casa Selva's booking assistant. Tell me your dates and how many people are traveling, and I'll help you pick a cabin and get a quote.",
+    "inputPlaceholder": "Type your message…",
+    "enviar": "Send",
+    "escribiendo": "Typing…",
+    "error": "I couldn't reply right now. Message us on WhatsApp at +52 322 244 1794."
   }
 }

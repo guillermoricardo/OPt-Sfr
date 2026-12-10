@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import ChatWidgetPlaceholder from "@/components/ChatWidgetPlaceholder";
+import ChatWidget from "@/components/ChatWidget";
 import "../globals.css";
 
 // Athelas y Mouse Deco (brand book) no están disponibles como webfonts libres.
@@ -51,7 +51,7 @@ export default async function LocaleLayout({
           <Header />
           <main>{children}</main>
           <Footer />
-          <ChatWidgetPlaceholder />
+          <ChatWidget />
         </NextIntlClientProvider>
       </body>
     </html>
