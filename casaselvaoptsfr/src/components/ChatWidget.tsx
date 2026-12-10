@@ -2,6 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
+
+const AVATAR = "/images/brand/chacha-avatar.webp";
 
 type Message = { role: "user" | "assistant"; content: string };
 
@@ -64,9 +67,12 @@ export default function ChatWidget() {
           role="dialog"
           aria-label={t("nombre")}
         >
-          <div className="border-b border-arena px-4 py-3">
-            <p className="font-display text-sm tracking-wider text-terracota">{t("nombre")}</p>
-            <p className="text-xs opacity-70">{t("subtitulo")}</p>
+          <div className="flex items-center gap-3 border-b border-arena px-4 py-3">
+            <Image src={AVATAR} alt="" width={44} height={44} className="h-11 w-11 rounded-full" />
+            <div>
+              <p className="font-display text-sm tracking-wider text-terracota">{t("nombre")}</p>
+              <p className="text-xs opacity-70">{t("subtitulo")}</p>
+            </div>
           </div>
 
           <div className="flex-1 space-y-3 overflow-y-auto px-4 py-3 text-sm leading-relaxed" aria-live="polite">
@@ -117,11 +123,15 @@ export default function ChatWidget() {
 
       <button
         onClick={() => setOpen((v) => !v)}
-        className="flex h-14 w-14 items-center justify-center rounded-full bg-terracota text-crema shadow-lg transition-opacity hover:opacity-90"
+        className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border-2 border-crema bg-terracota text-crema shadow-lg transition-transform hover:scale-105"
         aria-label={t("nombre")}
         aria-expanded={open}
       >
-        <span className="font-display text-sm">{open ? "×" : "C"}</span>
+        {open ? (
+          <span className="font-display text-2xl leading-none">×</span>
+        ) : (
+          <Image src={AVATAR} alt="" width={64} height={64} className="h-full w-full object-cover" priority />
+        )}
       </button>
     </div>
   );
